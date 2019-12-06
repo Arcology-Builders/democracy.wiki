@@ -3,13 +3,18 @@ Welcome to the Democracy.js Wiki
 This is currently being used to document weird or interesting issues that are neither
 urgent blocking bugs or vital features.
 
+You can find API documentation on the main Democracy.js homepage
+http://democracy.js.org
+
 # State variables of type Array or List are getting doubled in each stage due to Immutable.js `mergeDeep`
 
 This was causing a problem with state variables like `swapMethodParams` and `sourcePathList` and
 occasioned me to add `mergeNonLists` in `demo-utils` and to prefer it to Immutable.js's `mergeDeep`.
 
 You can test this by running in `aztec-cli`
-
+```
+NODE_ENV=DEVELOPMENT mocha -t 400000 tests/pt.spec.js
+```
 
 ```
  1) Private trade
