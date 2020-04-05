@@ -3,18 +3,19 @@
 Democracy.js has funds to give ongoing weekly stipends to contributors in the following roles, in addition to bounties that are paid on Gitcoin.
 
 Open Positions
-[Designer]
-[Roadmap Maker and Bounty Manager]
-[Wallet Developer]
-[Messenger Developer]
-[Ethereum Node Developer]
-[AZTEC / ZK Developer]
-[Secure Storage Developer]
-[Documentarian]
-[Business and Relations]
+
+* [Designer]
+* [Roadmap Maker and Bounty Manager]
+* [Wallet Developer]
+* [Messenger Developer]
+* [Ethereum Node Developer]
+* [AZTEC / ZK Developer]
+* [Secure Storage Developer]
+* [Documentarian]
+* [Business and Relations]
 
 Filled Positions
-[React Developer]
+* [React Developer]
 
 ## Budget 
 10 DAI weekly ongoing stipends * 10 positions = 100 DAI / week stipends
