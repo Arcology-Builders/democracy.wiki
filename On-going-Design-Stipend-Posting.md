@@ -1,1 +1,0 @@
-Democracy.js is a browser-first, zero-knowledge wallet for Ethereum, 
